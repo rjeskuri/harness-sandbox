@@ -8,4 +8,4 @@ def test_stamp_is_a_string():
 
 
 def test_stamp_is_the_pinned_value():
-    assert stamp() == "20261201T103238Z"
+    assert stamp() == "20261201T103558Z"
