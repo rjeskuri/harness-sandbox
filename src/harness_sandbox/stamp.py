@@ -5,4 +5,4 @@ from __future__ import annotations
 
 def stamp() -> str:
     """The stamp of the last loop smoke run that landed, or "" before the first."""
-    return "20261207T162228Z"
+    return "20261208T003824Z"
